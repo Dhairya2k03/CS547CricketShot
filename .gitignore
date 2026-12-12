@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Models
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Dataset
+dataset/
+*.tar.gz
+*.zip
+*.avi
+*.mp4
+
+# macOS
+.DS_Store
+
+# IDE / misc
+.idea/
+.vscode/
+*.log
+*~
