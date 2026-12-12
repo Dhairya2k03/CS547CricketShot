@@ -1,0 +1,15 @@
+venv/
+dataset/
+dataset_raw/
+data/
+clips/
+images_cache/
+features/
+features32/
+*.pt
+*.pth
+*.npy
+*.zip
+*.tar.gz
+__pycache__/
+.DS_Store
